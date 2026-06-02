@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/jorgemendez/Downloads/**)",
+      "Bash(unzip -o \"Encuesta libre al fin-handoff.zip\" -d \"encuesta-handoff\")",
+      "Bash(cp \"/Users/jorgemendez/Downloads/encuesta-handoff/encuesta-libre-al-fin/project/assets/logo.png\" \"/Users/jorgemendez/Documents/Proyectos/Encuesta libre al fin/assets/logo.png\")",
+      "Bash(cp \"/Users/jorgemendez/Downloads/encuesta-handoff/encuesta-libre-al-fin/project/assets/logo.jpeg\" \"/Users/jorgemendez/Documents/Proyectos/Encuesta libre al fin/assets/logo.jpeg\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(python3 -m http.server 3000)",
+      "Bash(echo \"Server PID: $!\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)"
+    ]
+  }
+}
